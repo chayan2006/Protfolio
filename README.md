@@ -1,23 +1,24 @@
 # 🚀 Personal Portfolio Website
 https://chayan2006.github.io/Protfolio/  
 
-Welcome to my personal portfolio website! This project showcases my skills, projects, and journey as an AI & ML Engineer. It features a modern, responsive design with immersive 3D effects and smooth animations.
+Welcome to my personal portfolio website! It showcases my skills, projects, and journey as an AI & ML Engineer, in an editorial, type-led design with light and dark themes.
 
 ## ✨ Features
 
-- **3D Interactive Elements**: Includes 3D tilt cards for projects and a rotating 3D cube representing my tech stack.
-- **Responsive Design**: Fully responsive layout that looks great on desktop, tablet, and mobile devices.
-- **Dynamic Animations**: Smooth entrance animations, floating elements, and a binary rain effect for a tech-savvy feel.
-- **Modern UI/UX**: Built with a dark-themed aesthetic using a curated color palette (Slate & Cyan/Blue).
-- **Parallax Background**: Interactive background elements that move with your mouse cursor.
-- **Scroll Spy Navigation**: Navigation bar that highlights the current section as you scroll.
+- **Editorial hero**: Oversized headline with a letter-by-letter reveal over a faded "code" background that lights up around the cursor.
+- **Folder-style projects**: Each project is a 3D folder that fans open on hover; clicking it opens a details panel with features, stack and links.
+- **Light & dark themes**: Toggle in the header; your choice is remembered.
+- **Slide-in navigation**: Accessible `<dialog>` menu with staggered letter animation.
+- **Journey timeline**: Education, awards and certifications in one list.
+- **Contact form**: Builds an email draft (mailto), so no backend is needed.
+- **Motion that respects users**: Scroll reveals and effects turn off with `prefers-reduced-motion`.
 
 ## 🛠️ Tech Stack
 
-- **HTML5**: Semantic structure of the website.
-- **Tailwind CSS**: Utility-first CSS framework for rapid and responsive styling.
-- **JavaScript (Vanilla)**: Core logic for animations, 3D effects, and interactivity.
-- **Lucide Icons**: Beautiful and consistent icons used throughout the site.
+- **HTML5**: Semantic structure.
+- **CSS3**: Hand-written styles with custom properties for theming (no framework).
+- **JavaScript (Vanilla)**: Animations, navigation, project panel and form logic.
+- **Fonts**: Space Grotesk & JetBrains Mono (Google Fonts).
 
 ## 📂 Project Structure
 
@@ -25,10 +26,9 @@ Welcome to my personal portfolio website! This project showcases my skills, proj
 portfolio/
 ├── assets/
 │   ├── css/
-│   │   └── style.css          # Custom CSS for 3D effects and animations
+│   │   └── style.css          # All styles (themes, layout, animations)
 │   └── js/
-│       ├── main.js            # Main JavaScript logic (Intro, Tilt, Parallax, etc.)
-│       └── tailwind-config.js # Custom Tailwind configuration
+│       └── main.js            # Interactions (theme, menu, folders, reveals, form)
 ├── index.html                 # Main entry point
 ├── chayan_profile.jpg         # Profile image
 └── README.md                  # Project documentation
@@ -54,4 +54,4 @@ portfolio/
 - **LinkedIn**: [Chayan Khatua](https://www.linkedin.com/in/chayan-khatua-8880851bb/)
 
 ---
-*© 2025 Chayan Khatua. All rights reserved.*
+*© 2026 Chayan Khatua. All rights reserved.*

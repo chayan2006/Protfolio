@@ -83,6 +83,7 @@
                     <a href="#skills"><span data-split>Skills</span></a>
                     <a href="#experience"><span data-split>Experience</span></a>
                     <a href="#journey"><span data-split>Awards</span></a>
+                    <a href="assets/Chayan_Khatua_CV.pdf" target="_blank" rel="noopener"><span data-split>Résumé (PDF)</span></a>
                     <a href="https://github.com/chayan2006" target="_blank" rel="noopener noreferrer"><span data-split>GitHub</span></a>
                 </div>
             </nav>
@@ -90,7 +91,7 @@
                 <a class="nav-panel-email" href="mailto:chayankhatua2006@gmail.com"><span data-split>chayankhatua2006@gmail.com</span></a>
                 <div class="nav-panel-socials">
                     <a href="https://github.com/chayan2006" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg><use href="#i-github"/></svg></a>
-                    <a href="https://www.linkedin.com/in/chayan-khatua-8880851bb/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg><use href="#i-linkedin"/></svg></a>
+                    <a href="https://www.linkedin.com/in/chayan-khatua/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg><use href="#i-linkedin"/></svg></a>
                     <a href="mailto:chayankhatua2006@gmail.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
                 </div>
             </div>
@@ -130,13 +131,15 @@
     "Top 10 · LPU Ideathon 2025"
   ],
   skills: {
-    languages: ["Python", "JavaScript", "C++", "C"],
-    frameworks: ["React", "NodeJS", "HTML & CSS", "FastAPI", "Flask"],
+    languages: ["C++", "JavaScript", "C", "Python"],
+    frameworks: ["HTML & CSS", "NodeJS", "React", "FastAPI", "Flask"],
     tools: ["MySQL", "MongoDB", "Git & GitHub", "Google Colab", "VS Code"]
   },
   based: "Kolkata, West Bengal",
   email: "chayankhatua2006@gmail.com",
   github: "https://github.com/chayan2006",
+  linkedin: "https://www.linkedin.com/in/chayan-khatua/",
+  resume: "/assets/Chayan_Khatua_CV.pdf",
   openTo: "AI/ML & full-stack opportunities"
 };
 
@@ -182,7 +185,10 @@ export default function Portfolio() {
                 <div class="bio-description">
                     <p class="bio-lead">I build <strong>intelligent solutions</strong> with AI/ML and <strong>full-stack web apps</strong> that make a real-world impact.</p>
                     <p class="bio-body">I'm a B.Tech Computer Science student at Lovely Professional University, specialising in AI &amp; ML. My work spans AI/ML development, full-stack web development and computer vision. I've won hackathons, earned certifications from Oracle and Google, and I'm especially interested in deep learning, NLP, Generative AI and cloud computing.</p>
-                    <a class="pill-link" href="#projects"><span data-wave>Explore projects</span><svg><use href="#i-arrow"/></svg></a>
+                    <div class="bio-actions">
+                        <a class="pill-link" href="#projects"><span data-wave>Explore projects</span><svg><use href="#i-arrow"/></svg></a>
+                        <a class="text-link" href="assets/Chayan_Khatua_CV.pdf" target="_blank" rel="noopener"><svg class="lead-icon"><use href="#i-doc"/></svg><span data-wave>Download CV</span><svg><use href="#i-arrow-down"/></svg></a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -202,7 +208,7 @@ export default function Portfolio() {
                             <p class="specimen-note">Core languages for models, systems &amp; the web</p>
                         </div>
                         <ul class="skills-type-mosaic">
-                            <li>Python</li><li>JavaScript</li><li>C++</li><li>C</li>
+                            <li>C++</li><li>JavaScript</li><li>C</li><li>Python</li>
                         </ul>
                     </article>
                     <article class="skills-specimen" data-reveal>
@@ -212,7 +218,7 @@ export default function Portfolio() {
                             <p class="specimen-note">Interfaces, APIs &amp; full-stack builds</p>
                         </div>
                         <ul class="skills-type-mosaic">
-                            <li>React</li><li>NodeJS</li><li>HTML &amp; CSS</li><li>FastAPI</li><li>Flask</li>
+                            <li>HTML &amp; CSS</li><li>NodeJS</li><li>React</li><li>FastAPI</li><li>Flask</li>
                         </ul>
                     </article>
                     <article class="skills-specimen" data-reveal>
@@ -324,15 +330,15 @@ export default function Portfolio() {
                         </div>
                         <div class="study-content">
                             <h3 id="lifelink-title">LifeLink AI</h3>
-                            <p class="project-category">Agentic AI for blood donation</p>
-                            <p class="study-description">An agentic AI system built on Groq LLaMA 3.1 that runs blood donation workflows. It matches donors with AI and forecasts blood demand, so donors can be mobilised before there's a shortage.</p>
+                            <p class="project-category">Blood donation web app · Jan 2026 – Feb 2026</p>
+                            <p class="study-description">An agentic AI system built with Groq LLaMA 3.1 and function calling that automates hospital, donor and admin workflows. An AI donor-matching engine and blood-demand forecasting let it mobilise donors before there's a shortage.</p>
                             <ul class="feature-list">
-                                <li>Agentic workflow orchestration with Groq LLaMA 3.1</li>
+                                <li>Agentic AI with Groq LLaMA 3.1 &amp; function calling</li>
                                 <li>AI-powered donor matching engine</li>
                                 <li>Predictive blood-demand forecasting</li>
-                                <li>Proactive donor mobilisation</li>
+                                <li>Automated hospital, donor &amp; admin workflows</li>
                             </ul>
-                            <div class="stack-list"><span>Groq LLaMA 3.1</span><span>Agentic AI</span><span>Full Stack</span></div>
+                            <div class="stack-list"><span>Groq LLaMA 3.1</span><span>Function Calling</span><span>Agentic AI</span><span>Full Stack</span></div>
                             <div class="project-links">
                                 <a class="text-link" href="https://github.com/chayan2006/live_life" target="_blank" rel="noopener noreferrer"><svg class="lead-icon"><use href="#i-github"/></svg><span data-wave>Source</span><svg><use href="#i-arrow"/></svg></a>
                             </div>
@@ -347,13 +353,13 @@ export default function Portfolio() {
                         </div>
                         <div class="study-content">
                             <h3 id="movierec-title">AI Movie Recommendation Platform</h3>
-                            <p class="project-category">AI-curated movie discovery</p>
-                            <p class="study-description">A full-stack platform built on the Google Gemini API. It writes AI descriptions and gives personalised recommendations, with trailers, metadata discovery and a recommendation engine.</p>
+                            <p class="project-category">Full-stack AI platform · Sep 2025</p>
+                            <p class="study-description">A full-stack AI movie recommendation platform that pulls in multiple APIs for discovery, metadata and trailers. The Google Gemini API writes descriptions and personalised recommendations in real time.</p>
                             <ul class="feature-list">
-                                <li>AI-generated descriptions with Google Gemini</li>
+                                <li>Real-time AI descriptions with Google Gemini</li>
                                 <li>Personalised recommendation engine</li>
                                 <li>Trailer integration</li>
-                                <li>Metadata discovery</li>
+                                <li>Multiple APIs for discovery &amp; metadata</li>
                             </ul>
                             <div class="stack-list"><span>Google Gemini</span><span>APIs</span><span>React</span></div>
                             <div class="project-links">
@@ -370,10 +376,10 @@ export default function Portfolio() {
                         </div>
                         <div class="study-content">
                             <h3 id="sehatai-title">SehatAI</h3>
-                            <p class="project-category">Healthcare AI platform</p>
-                            <p class="study-description">An AI orchestration layer for healthcare workflows that handles prompt engineering and model selection. It uses AI vision and document intelligence to analyse medical images and reports, and works both online and offline.</p>
+                            <p class="project-category">AI/ML Developer · In progress</p>
+                            <p class="study-description">I'm building the AI orchestration layer for SehatAI, which handles prompt engineering, model selection and triage logic across healthcare workflows. It also uses AI vision and document intelligence to analyse medical images and reports, and works both online and offline.</p>
                             <ul class="feature-list">
-                                <li>AI orchestration with prompt engineering &amp; model selection</li>
+                                <li>AI orchestration: prompt engineering, model selection &amp; triage logic</li>
                                 <li>AI vision for medical image analysis</li>
                                 <li>Document intelligence for medical reports</li>
                                 <li>Hybrid online / offline architecture</li>
@@ -463,7 +469,7 @@ export default function Portfolio() {
                         <span class="timeline-date">2025 — 2029</span>
                         <div class="timeline-body">
                             <h3>B.Tech Computer Science</h3>
-                            <p class="timeline-org">Specialization: AI &amp; ML · Lovely Professional University (LPU) · CGPA 6.5/10.0</p>
+                            <p class="timeline-org">Specialization: AI &amp; ML · Lovely Professional University, Punjab, India · CGPA 6.5/10.0</p>
                             <p>Coursework: Machine Learning, Data Structures &amp; Algorithms, DBMS, Full-Stack Web Development and Artificial Intelligence, with a focus on putting AI/ML concepts into practice through projects and industry experience.</p>
                         </div>
                         <span class="timeline-tag">Education</span>
@@ -472,7 +478,7 @@ export default function Portfolio() {
                         <span class="timeline-date">2026</span>
                         <div class="timeline-body">
                             <h3>1st Prize, FMS Hackathon 4.0</h3>
-                            <p class="timeline-org">International level · LifeLink, a blood donation web app</p>
+                            <p class="timeline-org">International level · LifeLink, a blood donation web app · Competed against international teams</p>
                         </div>
                         <span class="timeline-tag">Award</span>
                     </li>
@@ -480,7 +486,7 @@ export default function Portfolio() {
                         <span class="timeline-date">2025</span>
                         <div class="timeline-body">
                             <h3>1st Prize, IGNITE Hackathon 2025</h3>
-                            <p class="timeline-org">College level · AI Movie Recommendation Platform</p>
+                            <p class="timeline-org">College level · AI-Powered Movie Recommendation Website</p>
                         </div>
                         <span class="timeline-tag">Award</span>
                     </li>
@@ -507,7 +513,7 @@ export default function Portfolio() {
                     <ul class="cert-grid">
                         <li><strong>OCI Data Science Professional</strong><span>Oracle University</span></li>
                         <li><strong>OCI Generative AI Certified Professional</strong><span>Oracle University</span></li>
-                        <li><strong>Google Gemini Certified Student</strong><span>Google Learning Credentials · Generative AI</span></li>
+                        <li><strong>Gemini Certified Student</strong><span>Google Learning</span></li>
                         <li><strong>AI and Prompt Engineering</strong><span>Simplilearn · Professional training</span></li>
                         <li><strong>Agentic AI Saksham Program</strong><span>Specialised AI &amp; LLM training program</span></li>
                     </ul>
@@ -525,9 +531,10 @@ export default function Portfolio() {
                         <a class="contact-email" href="mailto:chayankhatua2006@gmail.com"><span data-wave>chayankhatua2006@gmail.com</span></a>
                         <a class="contact-phone" href="tel:+918101799554">+91 81017 99554</a>
                         <span class="contact-location">Kolkata, West Bengal</span>
+                        <a class="text-link" href="assets/Chayan_Khatua_CV.pdf" target="_blank" rel="noopener"><svg class="lead-icon"><use href="#i-doc"/></svg><span data-wave>Download my CV</span><svg><use href="#i-arrow-down"/></svg></a>
                         <div class="contact-socials">
                             <a href="https://github.com/chayan2006" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg><use href="#i-github"/></svg></a>
-                            <a href="https://www.linkedin.com/in/chayan-khatua-8880851bb/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg><use href="#i-linkedin"/></svg></a>
+                            <a href="https://www.linkedin.com/in/chayan-khatua/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg><use href="#i-linkedin"/></svg></a>
                         </div>
                     </div>
                 </div>
@@ -569,6 +576,7 @@ export default function Portfolio() {
                     <a href="#skills">Skills</a>
                     <a href="#experience">Experience</a>
                     <a href="#journey">Awards</a>
+                    <a href="assets/Chayan_Khatua_CV.pdf" target="_blank" rel="noopener">Résumé</a>
                     <a href="#contact">Contact</a>
                 </div>
             </nav>

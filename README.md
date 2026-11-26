@@ -31,6 +31,7 @@ portfolio/
 │       └── main.js            # Interactions (theme, menu, folders, reveals, form)
 ├── index.html                 # Main entry point
 ├── chayan_profile.jpg         # Profile image
+├── assets/Chayan_Khatua_CV.pdf  # Downloadable CV
 └── README.md                  # Project documentation
 ```
 
@@ -51,7 +52,7 @@ portfolio/
 - **Role**: AI & ML Engineer
 - **Education**: B.Tech CSE (AI & ML) at Lovely Professional University
 - **GitHub**: [chayan2006](https://github.com/chayan2006)
-- **LinkedIn**: [Chayan Khatua](https://www.linkedin.com/in/chayan-khatua-8880851bb/)
+- **LinkedIn**: [Chayan Khatua](https://www.linkedin.com/in/chayan-khatua/)
 
 ---
 *© 2026 Chayan Khatua. All rights reserved.*

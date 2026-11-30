@@ -8,6 +8,35 @@
     <meta name="description"
         content="Portfolio of Chayan Khatua, an AI & ML engineer and B.Tech CSE student at Lovely Professional University building agentic AI systems and full-stack web apps.">
     <meta name="theme-color" content="#f7f4f0">
+    <link rel="canonical" href="https://chayan2006.github.io/Protfolio/">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+    <!-- Link previews (WhatsApp, LinkedIn, X, Slack...) -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Chayan Khatua | AI &amp; ML Engineer">
+    <meta property="og:description" content="AI &amp; ML engineer and B.Tech CSE student at LPU. Builder of LifeLink AI (1st prize, FMS Hackathon 4.0) and other agentic AI and full-stack projects.">
+    <meta property="og:url" content="https://chayan2006.github.io/Protfolio/">
+    <meta property="og:image" content="https://chayan2006.github.io/Protfolio/assets/chayan-photo.jpg">
+    <meta property="og:image:alt" content="Portrait of Chayan Khatua">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Chayan Khatua",
+        "url": "https://chayan2006.github.io/Protfolio/",
+        "image": "https://chayan2006.github.io/Protfolio/assets/chayan-photo.jpg",
+        "jobTitle": "AI & ML Engineer",
+        "email": "mailto:chayankhatua2006@gmail.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Kolkata", "addressRegion": "West Bengal", "addressCountry": "IN" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Lovely Professional University" },
+        "worksFor": { "@type": "Organization", "name": "Stream Bird India" },
+        "knowsAbout": ["Machine Learning", "Agentic AI", "Generative AI", "Computer Vision", "Python", "React", "NodeJS"],
+        "sameAs": ["https://github.com/chayan2006", "https://www.linkedin.com/in/chayan-khatua/"]
+    }
+    </script>
 
     <!-- Theme + JS flag before paint (prevents flashes) -->
     <script>
@@ -26,7 +55,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=9">
 </head>
 
 <body>
@@ -139,7 +168,8 @@
   email: "chayankhatua2006@gmail.com",
   github: "https://github.com/chayan2006",
   linkedin: "https://www.linkedin.com/in/chayan-khatua/",
-  resume: "/assets/Chayan_Khatua_CV.pdf",
+  resume: "assets/Chayan_Khatua_CV.pdf",
+  assistant: "Python bot running on MicroPython in your browser",
   openTo: "AI/ML & full-stack opportunities"
 };
 
@@ -159,7 +189,7 @@ export default function Portfolio() {
                 </h1>
 
                 <a href="#biography" class="hero-portrait" aria-label="About Chayan Khatua">
-                    <img src="chayan_profile.jpg" alt="Chayan Khatua in black and white" width="800" height="800">
+                    <img src="assets/chayan-photo.jpg" alt="Chayan Khatua in black and white" width="1086" height="1448">
                 </a>
 
                 <div class="hero-footer">
@@ -179,7 +209,7 @@ export default function Portfolio() {
                     </div>
                 </div>
                 <figure class="bio-portrait">
-                    <img src="chayan_profile.jpg" alt="Portrait of Chayan Khatua" loading="lazy" width="800" height="800">
+                    <img src="assets/chayan-photo.jpg" alt="Portrait of Chayan Khatua" loading="lazy" width="1086" height="1448">
                     <figcaption><span class="status-dot"></span>Open to internships</figcaption>
                 </figure>
                 <div class="bio-description">
@@ -587,15 +617,35 @@ export default function Portfolio() {
                 <span>Kolkata, West Bengal</span>
             </div>
         </div>
-        <div class="footer-name wrap" aria-hidden="true">CHAYAN</div>
-        <div class="wrap footer-bottom">
-            <small>© <span data-year>2026</span> Chayan Khatua</small>
-            <small>Off the clock: football &amp; drawing</small>
-            <a href="#main" class="back-to-top">Back to top <svg><use href="#i-arrow-up"/></svg></a>
+        <div class="footer-finale">
+            <div class="wrap footer-finale-heading">
+                <p>See you around.</p>
+                <a href="#main" class="back-to-top">Back to top <svg><use href="#i-arrow-up"/></svg></a>
+            </div>
+            <p id="crowd-desc" class="sr-only">Chayan, drawn in black-and-white anime style with glasses, tousled hair, a zip-up track jacket and baggy track pants, stands on a city pavement with one hand in his hair, in front of his name in giant letters.</p>
+            <button type="button" class="crowd-scene" aria-pressed="false" aria-label="CHAYAN." aria-describedby="crowd-desc">
+                <span class="crowd-name" aria-hidden="true">CHAYAN.</span>
+                <canvas class="crowd-layer crowd-back" aria-hidden="true"></canvas>
+                <span class="crowd-me" aria-hidden="true">
+                    <span class="crowd-me-shadow"></span>
+                    <img class="crowd-portrait" src="assets/footer/chayan-anime.webp" alt="" width="518" height="1400" loading="lazy" decoding="async">
+                    <span class="crowd-tag">That's me</span>
+                </span>
+                <canvas class="crowd-layer crowd-front" aria-hidden="true"></canvas>
+                <span class="crowd-hint" aria-hidden="true"><span class="crowd-hint-pause">Click to pause</span><span class="crowd-hint-play">Click to play</span></span>
+            </button>
+            <div class="wrap footer-bottom">
+                <small>© <span data-year>2026</span> Chayan Khatua</small>
+                <small>Hand-built in HTML, CSS, JavaScript &amp; Python.</small>
+                <small>Off the clock: football &amp; drawing</small>
+            </div>
         </div>
     </footer>
 
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js?v=9"></script>
+    <script src="assets/js/motion.js?v=9"></script>
+    <script src="assets/js/crowd.js?v=9"></script>
+    <script src="assets/js/chatbot.js?v=9"></script>
 </body>
 
 </html>

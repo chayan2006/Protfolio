@@ -100,28 +100,6 @@
         startHero();
     }
 
-    /* ---------- Glyph spotlight (follows cursor in hero) ---------- */
-    const glyphBg = document.querySelector('.glyph-background');
-    const glyphCode = glyphBg && glyphBg.querySelector('.glyph-code');
-    if (glyphCode && !reduceMotion && window.matchMedia('(hover: hover)').matches) {
-        const spot = glyphCode.cloneNode(true);
-        spot.classList.add('is-spot');
-        glyphBg.appendChild(spot);
-        let raf = 0;
-        hero.addEventListener('pointermove', (e) => {
-            cancelAnimationFrame(raf);
-            raf = requestAnimationFrame(() => {
-                const r = glyphBg.getBoundingClientRect();
-                spot.style.setProperty('--mx', e.clientX - r.left + 'px');
-                spot.style.setProperty('--my', e.clientY - r.top + 'px');
-            });
-        });
-        hero.addEventListener('pointerleave', () => {
-            spot.style.setProperty('--mx', '-400px');
-            spot.style.setProperty('--my', '-400px');
-        });
-    }
-
     /* ---------- Navigation dialog ---------- */
     const dialog = document.getElementById('navigation-panel');
     const menuBtn = document.querySelector('.nav-menu-trigger');
@@ -177,22 +155,6 @@
             });
         }, { rootMargin: '-45% 0px -50% 0px' });
         trackedSections.forEach((s) => sectionObserver.observe(s));
-    }
-
-    /* ---------- Reveal on scroll ---------- */
-    const revealEls = document.querySelectorAll('[data-reveal]');
-    if ('IntersectionObserver' in window && !reduceMotion) {
-        const revealObserver = new IntersectionObserver((entries, obs) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('is-visible');
-                    obs.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-        revealEls.forEach((el) => revealObserver.observe(el));
-    } else {
-        revealEls.forEach((el) => el.classList.add('is-visible'));
     }
 
     /* ---------- Project folders ---------- */
@@ -263,19 +225,4 @@
         }
     });
 
-    /* ---------- Footer name parallax ---------- */
-    const footerName = document.querySelector('.footer-name');
-    if (footerName && !reduceMotion) {
-        let ticking = false;
-        window.addEventListener('scroll', () => {
-            if (ticking) return;
-            ticking = true;
-            requestAnimationFrame(() => {
-                const r = footerName.getBoundingClientRect();
-                const progress = Math.min(Math.max(1 - r.top / window.innerHeight, 0), 1);
-                footerName.style.setProperty('--footer-shift', (1 - progress) * 60 + 'px');
-                ticking = false;
-            });
-        }, { passive: true });
-    }
 })();

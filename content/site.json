@@ -1,0 +1,552 @@
+{
+  "meta": {
+    "schema": 1,
+    "updated": "",
+    "assets_version": 11
+  },
+  "site": {
+    "title": "Chayan Khatua | AI & ML Engineer",
+    "description": "Portfolio of Chayan Khatua, an AI & ML engineer and B.Tech CSE student at Lovely Professional University building agentic AI systems and full-stack web apps.",
+    "share_title": "Chayan Khatua | AI & ML Engineer",
+    "share_description": "AI & ML engineer and B.Tech CSE student at LPU. Builder of LifeLink AI (1st prize, FMS Hackathon 4.0) and other agentic AI and full-stack projects.",
+    "url": "https://chayan2006.github.io/Protfolio/",
+    "share_image": "assets/chayan-photo.jpg",
+    "share_image_alt": "Portrait of Chayan Khatua",
+    "favicon": "assets/favicon.svg"
+  },
+  "person": {
+    "name": "Chayan Khatua",
+    "job_title": "AI & ML Engineer",
+    "email": "chayankhatua2006@gmail.com",
+    "phone": "+91 81017 99554",
+    "location": "Kolkata, West Bengal",
+    "city": "Kolkata",
+    "region": "West Bengal",
+    "country": "IN",
+    "university": "Lovely Professional University",
+    "employer": "Stream Bird India",
+    "knows_about": [
+      "Machine Learning",
+      "Agentic AI",
+      "Generative AI",
+      "Computer Vision",
+      "Python",
+      "React",
+      "NodeJS"
+    ],
+    "github": "https://github.com/chayan2006",
+    "linkedin": "https://www.linkedin.com/in/chayan-khatua/",
+    "resume": "assets/Chayan_Khatua_CV.pdf",
+    "open_to": "AI/ML & full-stack opportunities"
+  },
+  "theme": {
+    "accent": "#d8ff3e",
+    "default_mode": "auto",
+    "show_theme_toggle": true,
+    "animations": {
+      "intro": true,
+      "portrait_journey": true,
+      "code_background": true,
+      "section_reveal": true,
+      "career_road": true,
+      "rolling_icons": true
+    }
+  },
+  "layout": {
+    "order": [
+      "skills",
+      "projects",
+      "experience",
+      "journey"
+    ]
+  },
+  "nav": {
+    "wordmark": "Chayan",
+    "links": [
+      {
+        "label": "Projects",
+        "href": "#projects",
+        "group": "primary"
+      },
+      {
+        "label": "About",
+        "href": "#about",
+        "group": "primary"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact",
+        "group": "primary"
+      },
+      {
+        "label": "Skills",
+        "href": "#skills",
+        "group": "secondary"
+      },
+      {
+        "label": "Experience",
+        "href": "#experience",
+        "group": "secondary"
+      },
+      {
+        "label": "Awards",
+        "href": "#journey",
+        "group": "secondary"
+      },
+      {
+        "label": "Résumé (PDF)",
+        "href": "{resume}",
+        "group": "secondary"
+      },
+      {
+        "label": "GitHub",
+        "href": "{github}",
+        "group": "secondary"
+      }
+    ]
+  },
+  "hero": {
+    "line1": "AI & ML",
+    "line2": "ENGINEER",
+    "brackets": true,
+    "aria_label": "",
+    "photo": "assets/chayan-photo.jpg",
+    "photo_width": 1086,
+    "photo_height": 1448,
+    "photo_alt": "Chayan Khatua in black and white",
+    "scroll_label": "Scroll",
+    "terminal_text": "/AI & ML ENGINEERING",
+    "code_text": ""
+  },
+  "about": {
+    "greeting": "Hi, I'm",
+    "name": "Chayan.",
+    "role": "AI & ML Engineer",
+    "role_suffix": "in the making.",
+    "current_label": "Currently at",
+    "current_title": "Stream Bird India",
+    "current_line": "Web Developer (Freelance), since May 2026",
+    "current_sub": "B.Tech CSE (AI & ML) at LPU · Kolkata, India",
+    "photo": "assets/chayan-photo.jpg",
+    "photo_width": 1086,
+    "photo_height": 1448,
+    "photo_alt": "Portrait of Chayan Khatua",
+    "show_status": true,
+    "status": "Open to internships",
+    "lead": "I build **intelligent solutions** with AI/ML and **full-stack web apps** that make a real-world impact.",
+    "body": "I'm a B.Tech Computer Science student at Lovely Professional University, specialising in AI & ML. My work spans AI/ML development, full-stack web development and computer vision. I've won hackathons, earned certifications from Oracle and Google, and I'm especially interested in deep learning, NLP, Generative AI and cloud computing.",
+    "button_label": "Explore projects",
+    "button_href": "#projects",
+    "show_cv_button": true,
+    "cv_label": "Download CV"
+  },
+  "skills": {
+    "visible": true,
+    "heading": "Tech Stack",
+    "subheading": "The tools behind\nmy work.",
+    "groups": [
+      {
+        "name": "Languages",
+        "note": "Core languages for models, systems & the web",
+        "items": [
+          "C++",
+          "JavaScript",
+          "C",
+          "Python"
+        ]
+      },
+      {
+        "name": "Frameworks",
+        "note": "Interfaces, APIs & full-stack builds",
+        "items": [
+          "HTML & CSS",
+          "NodeJS",
+          "React",
+          "FastAPI",
+          "Flask"
+        ]
+      },
+      {
+        "name": "Tools & Databases",
+        "note": "Data, notebooks & workflow",
+        "items": [
+          "MySQL",
+          "MongoDB",
+          "Git & GitHub",
+          "Google Colab",
+          "VS Code"
+        ]
+      },
+      {
+        "name": "Soft Skills",
+        "note": "How I work with people",
+        "items": [
+          "Problem-Solving",
+          "Team Player",
+          "Adaptability",
+          "Communication"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "visible": true,
+    "heading": "Featured\nProjects",
+    "link_label": "GitHub",
+    "link_url": "{github}",
+    "intro": "Things I've built with AI/ML and modern web tech. Open a folder to explore a project.",
+    "panel_label": "Project details",
+    "view_label": "View project",
+    "items": [
+      {
+        "id": "lifelink",
+        "title": "LifeLink AI",
+        "folder_title": "LifeLink\nAI",
+        "caption": "Agentic blood donation AI",
+        "preview_label": "Agentic AI",
+        "preview_headline": "1st prize,\nFMS 4.0.",
+        "preview_sub": "Groq LLaMA 3.1",
+        "paper_back": "Project overview",
+        "paper_front": "Details & source",
+        "highlight_big": "1st\nprize",
+        "highlight_note": "FMS Hackathon 4.0, international level, 2026",
+        "category": "Blood donation web app · Jan 2026 – Feb 2026",
+        "description": "An agentic AI system built with Groq LLaMA 3.1 and function calling that automates hospital, donor and admin workflows. An AI donor-matching engine and blood-demand forecasting let it mobilise donors before there's a shortage.",
+        "features": [
+          "Agentic AI with Groq LLaMA 3.1 & function calling",
+          "AI-powered donor matching engine",
+          "Predictive blood-demand forecasting",
+          "Automated hospital, donor & admin workflows"
+        ],
+        "stack": [
+          "Groq LLaMA 3.1",
+          "Function Calling",
+          "Agentic AI",
+          "Full Stack"
+        ],
+        "links": [
+          {
+            "label": "Source",
+            "url": "https://github.com/chayan2006/live_life"
+          }
+        ]
+      },
+      {
+        "id": "movierec",
+        "title": "AI Movie Recommendation Platform",
+        "folder_title": "Movie\nRec AI",
+        "caption": "AI-curated movie discovery",
+        "preview_label": "Gemini API",
+        "preview_headline": "Find the\nnext film.",
+        "preview_sub": "1st prize · IGNITE 2025",
+        "paper_back": "Project overview",
+        "paper_front": "Details & source",
+        "highlight_big": "Gemini\ninside",
+        "highlight_note": "1st prize, IGNITE Hackathon 2025 (college level)",
+        "category": "Full-stack AI platform · Sep 2025",
+        "description": "A full-stack AI movie recommendation platform that pulls in multiple APIs for discovery, metadata and trailers. The Google Gemini API writes descriptions and personalised recommendations in real time.",
+        "features": [
+          "Real-time AI descriptions with Google Gemini",
+          "Personalised recommendation engine",
+          "Trailer integration",
+          "Multiple APIs for discovery & metadata"
+        ],
+        "stack": [
+          "Google Gemini",
+          "APIs",
+          "React"
+        ],
+        "links": [
+          {
+            "label": "Source",
+            "url": "https://github.com/chayan2006/movie--recommendationAPI"
+          }
+        ]
+      },
+      {
+        "id": "sehatai",
+        "title": "SehatAI",
+        "folder_title": "SehatAI",
+        "caption": "Healthcare AI platform",
+        "preview_label": "Healthcare AI",
+        "preview_headline": "Work in\nprogress.",
+        "preview_sub": "Vision · documents",
+        "paper_back": "Project overview",
+        "paper_front": "Architecture & repos",
+        "highlight_big": "In\nprogress",
+        "highlight_note": "Hybrid online / offline architecture",
+        "category": "AI/ML Developer · In progress",
+        "description": "I'm building the AI orchestration layer for SehatAI, which handles prompt engineering, model selection and triage logic across healthcare workflows. It also uses AI vision and document intelligence to analyse medical images and reports, and works both online and offline.",
+        "features": [
+          "AI orchestration: prompt engineering, model selection & triage logic",
+          "AI vision for medical image analysis",
+          "Document intelligence for medical reports",
+          "Hybrid online / offline architecture"
+        ],
+        "stack": [
+          "Computer Vision",
+          "AI/ML",
+          "In Progress"
+        ],
+        "links": [
+          {
+            "label": "Repositories",
+            "url": "https://github.com/orgs/SehatAI/repositories"
+          }
+        ]
+      },
+      {
+        "id": "portfolio",
+        "title": "Personal Portfolio",
+        "folder_title": "Portfolio",
+        "caption": "Editorial personal site",
+        "preview_label": "Front-end",
+        "preview_headline": "You're\nlooking at it.",
+        "preview_sub": "HTML · CSS · JS",
+        "paper_back": "Project overview",
+        "paper_front": "Details & live site",
+        "highlight_big": "v3.0",
+        "highlight_note": "Editorial redesign: type-led, light & dark",
+        "category": "Editorial personal site",
+        "description": "The site you're on. It's built by hand with plain HTML, CSS and JavaScript, with a type-led layout, light and dark themes, folder-style project cards and motion that respects reduced-motion settings.",
+        "features": [
+          "No frameworks, no build step",
+          "Light & dark theme with saved preference",
+          "Accessible dialog navigation & keyboard support"
+        ],
+        "stack": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "links": [
+          {
+            "label": "Live site",
+            "url": "https://chayan2006.github.io/Protfolio/"
+          },
+          {
+            "label": "Source",
+            "url": "https://github.com/chayan2006/Protfolio"
+          }
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "visible": true,
+    "heading": "Experience",
+    "subheading": "Current work.\nReal projects, real users.",
+    "items": [
+      {
+        "date": "May 2026 — Present",
+        "title": "Web Developer",
+        "org": "Stream Bird India (Freelance) · Uttar Pradesh, India · Remote",
+        "points": [
+          "Built and deployed a complete company website, covering the frontend, backend integration and performance optimisation",
+          "Built a responsive design using React and modern web technologies",
+          "Optimised website performance and ensured cross-browser compatibility"
+        ],
+        "text": "",
+        "stack": [
+          "React",
+          "JavaScript",
+          "NodeJS",
+          "Full Stack"
+        ],
+        "tag": "Freelance",
+        "current": true
+      },
+      {
+        "date": "Sep 2025 — Nov 2025",
+        "title": "Business Analyst",
+        "org": "Internwave Edtech · LPU · Remote",
+        "points": [
+          "Analysed student engagement data with AI/ML frameworks to surface business insights the team could act on",
+          "Delivered structured data-storytelling reports for product and operational decisions",
+          "Used Python and data analytics to identify key performance metrics"
+        ],
+        "text": "",
+        "stack": [
+          "Python",
+          "AI/ML",
+          "Data Analytics"
+        ],
+        "tag": "Internship",
+        "current": false
+      }
+    ]
+  },
+  "journey": {
+    "visible": true,
+    "heading": "Journey",
+    "subheading": "Back to the foundations.\nWinning a few along the way.",
+    "items": [
+      {
+        "date": "2025 — 2029",
+        "title": "B.Tech Computer Science",
+        "org": "Specialization: AI & ML · Lovely Professional University, Punjab, India · CGPA 6.5/10.0",
+        "points": [],
+        "text": "Coursework: Machine Learning, Data Structures & Algorithms, DBMS, Full-Stack Web Development and Artificial Intelligence, with a focus on putting AI/ML concepts into practice through projects and industry experience.",
+        "stack": [],
+        "tag": "Education",
+        "current": true
+      },
+      {
+        "date": "2026",
+        "title": "1st Prize, FMS Hackathon 4.0",
+        "org": "International level · LifeLink, a blood donation web app · Competed against international teams",
+        "points": [],
+        "text": "",
+        "stack": [],
+        "tag": "Award",
+        "current": false
+      },
+      {
+        "date": "2025",
+        "title": "1st Prize, IGNITE Hackathon 2025",
+        "org": "College level · AI-Powered Movie Recommendation Website",
+        "points": [],
+        "text": "",
+        "stack": [],
+        "tag": "Award",
+        "current": false
+      },
+      {
+        "date": "2025",
+        "title": "Top 5, National Hackathon",
+        "org": "National level · AI Medical Triage Bot",
+        "points": [],
+        "text": "",
+        "stack": [],
+        "tag": "Award",
+        "current": false
+      },
+      {
+        "date": "2025",
+        "title": "Top 10, LPU Ideathon 2025",
+        "org": "24-hour hackathon · Smart Traffic Management System",
+        "points": [],
+        "text": "",
+        "stack": [],
+        "tag": "Award",
+        "current": false
+      }
+    ],
+    "certs_title": "Certifications",
+    "certs": [
+      {
+        "title": "OCI Data Science Professional",
+        "issuer": "Oracle University"
+      },
+      {
+        "title": "OCI Generative AI Certified Professional",
+        "issuer": "Oracle University"
+      },
+      {
+        "title": "Gemini Certified Student",
+        "issuer": "Google Learning"
+      },
+      {
+        "title": "AI and Prompt Engineering",
+        "issuer": "Simplilearn · Professional training"
+      },
+      {
+        "title": "Agentic AI Saksham Program",
+        "issuer": "Specialised AI & LLM training program"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Let's talk.",
+    "text": "I'm looking for new opportunities to work on AI/ML projects and full-stack applications. If you have a role, a project or a question, send me a note.",
+    "show_phone": true,
+    "show_location": true,
+    "show_cv": true,
+    "cv_label": "Download my CV",
+    "socials": [
+      {
+        "label": "GitHub",
+        "url": "{github}",
+        "icon": "github"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "{linkedin}",
+        "icon": "linkedin"
+      }
+    ],
+    "form": {
+      "name_label": "Name",
+      "name_placeholder": "Your name",
+      "email_label": "Email",
+      "email_placeholder": "you@example.com",
+      "message_label": "What do you have in mind?",
+      "message_placeholder": "An internship, a project, a question…",
+      "button": "Create email draft",
+      "note": "Opens your email app with the message ready to send.",
+      "subject_prefix": "Hello from "
+    }
+  },
+  "footer": {
+    "name": "Chayan.",
+    "tagline": "AI & ML Engineer.\nB.Tech CSE at LPU · Web Developer at Stream Bird India.",
+    "explore_label": "Explore",
+    "links": [
+      {
+        "label": "Projects",
+        "href": "#projects"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Skills",
+        "href": "#skills"
+      },
+      {
+        "label": "Experience",
+        "href": "#experience"
+      },
+      {
+        "label": "Awards",
+        "href": "#journey"
+      },
+      {
+        "label": "Résumé",
+        "href": "{resume}"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "contact_label": "Get in touch",
+    "show_phone": true,
+    "show_location": true,
+    "see_you": "See you around.",
+    "back_to_top": "Back to top",
+    "scene": {
+      "show": true,
+      "giant_name": "CHAYAN.",
+      "image": "assets/footer/chayan-anime.webp",
+      "image_width": 518,
+      "image_height": 1400,
+      "tag": "That's me",
+      "description": "Chayan, drawn in black-and-white anime style with glasses, tousled hair, a zip-up track jacket and baggy track pants, stands on a city pavement with one hand in his hair, in front of his name in giant letters.",
+      "people": []
+    },
+    "bottom": [
+      "© {year} Chayan Khatua",
+      "Hand-built in HTML, CSS, JavaScript & Python.",
+      "Off the clock: football & drawing"
+    ]
+  },
+  "assistant": {
+    "enabled": true,
+    "button_label": "Ask about Chayan",
+    "title": "Ask about Chayan",
+    "subtitle": "Answers only from his CV & portfolio",
+    "placeholder": "Ask about projects, skills, experience…"
+  }
+}

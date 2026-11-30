@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <title>Preview</title>
+    <!-- The admin portal sends the page it's rendering to this frame. It lives at the site root
+         and writes the page itself (from its own script), so images, styles, scripts and in-page
+         links resolve exactly as on the real site. -->
+    <script>
+        window.addEventListener('message', function (e) {
+            if (e.origin !== location.origin || !e.data || e.data.type !== 'portfolio-preview') return;
+            var knowledge = e.data.knowledge;
+            document.open();
+            document.write(e.data.html);
+            document.close();
+            if (typeof knowledge === 'string') window.KNOWLEDGE_OVERRIDE = knowledge;   // unpublished assistant edits
+        });
+    </script>
+</head>
+<body style="font-family: system-ui, sans-serif; color: #5b5a57; display: grid; place-items: center; min-height: 100vh; margin: 0;">
+    <p>Live preview for the admin portal.</p>
+</body>
+</html>

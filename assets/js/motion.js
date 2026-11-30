@@ -391,9 +391,11 @@
         });
     }
 
-    initReveal();
-    initWaveIcons();
-    initCareerRoad();
-    initGlyphs();
-    initPortraitJourney();
+    // Each animation can be switched off in the admin portal (Theme & animations).
+    const on = (name) => !(window.SITE_CONFIG && window.SITE_CONFIG.animations && window.SITE_CONFIG.animations[name] === false);
+    if (on('section_reveal')) initReveal();
+    if (on('rolling_icons')) initWaveIcons();
+    if (on('career_road')) initCareerRoad();
+    if (on('code_background')) initGlyphs();
+    if (on('portrait_journey')) initPortraitJourney();
 })();

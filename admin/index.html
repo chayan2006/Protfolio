@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Portfolio admin</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css?v=1">
+</head>
+
+<body>
+    <!-- ==================== LOGIN ==================== -->
+    <section id="login" class="login" hidden>
+        <div class="login-card">
+            <div class="login-brand"><span class="brand-mark">CK</span><span>Portfolio admin</span></div>
+            <h1>Edit your site without touching code.</h1>
+            <p class="muted">Changes are saved to your GitHub repository and go live on your site about a minute after you press Publish.</p>
+
+            <form id="login-form" class="login-form" autocomplete="off">
+                <label for="login-token">GitHub access token</label>
+                <input id="login-token" type="password" placeholder="github_pat_…" spellcheck="false" required>
+                <label class="check"><input id="login-remember" type="checkbox"> Remember on this device</label>
+                <details class="login-advanced">
+                    <summary>Repository settings</summary>
+                    <div class="login-grid">
+                        <label>Owner<input id="login-owner" type="text" spellcheck="false"></label>
+                        <label>Repository<input id="login-repo" type="text" spellcheck="false"></label>
+                        <label>Branch<input id="login-branch" type="text" spellcheck="false"></label>
+                        <label class="span-3">API address<input id="login-api" type="text" spellcheck="false"></label>
+                    </div>
+                </details>
+                <p id="login-error" class="form-error" role="alert" hidden></p>
+                <button type="submit" class="btn btn-primary btn-wide" id="login-submit">Connect to GitHub</button>
+                <button type="button" class="btn btn-ghost btn-wide" id="login-local">Just preview (no publishing)</button>
+            </form>
+
+            <details class="token-help" open>
+                <summary>How to get a token (2 minutes, once)</summary>
+                <ol>
+                    <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → New fine-grained token</a>.</li>
+                    <li>Name it <em>Portfolio admin</em> and pick an expiry (up to a year).</li>
+                    <li>Under <strong>Repository access</strong>, choose <em>Only select repositories</em> → <strong>Protfolio</strong>.</li>
+                    <li>Under <strong>Permissions → Repository permissions</strong>, set <strong>Contents</strong> to <em>Read and write</em>.</li>
+                    <li>Click <em>Generate token</em>, copy it and paste it above.</li>
+                </ol>
+                <p class="muted small">The token stays in this browser and is only ever sent to GitHub. It can only change this one repository. You can revoke it on GitHub at any time.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- ==================== APP ==================== -->
+    <div id="app" class="app" hidden>
+        <header class="topbar">
+            <div class="topbar-brand"><span class="brand-mark">CK</span><span>Portfolio admin</span></div>
+            <p class="topbar-status" id="status" aria-live="polite"></p>
+            <div class="topbar-actions">
+                <div class="seg" role="group" aria-label="Preview size">
+                    <button type="button" class="seg-btn is-active" data-device="desktop" title="Desktop preview">Desktop</button>
+                    <button type="button" class="seg-btn" data-device="tablet" title="Tablet preview">Tablet</button>
+                    <button type="button" class="seg-btn" data-device="mobile" title="Phone preview">Phone</button>
+                </div>
+                <button type="button" class="btn btn-ghost" id="toggle-preview" aria-pressed="true">Hide preview</button>
+                <a class="btn btn-ghost" id="view-site" target="_blank" rel="noopener">View site ↗</a>
+                <button type="button" class="btn btn-primary" id="publish">Publish</button>
+            </div>
+        </header>
+
+        <nav class="sidebar" id="sidebar" aria-label="Sections"></nav>
+
+        <main class="editor" id="editor" tabindex="-1"></main>
+
+        <section class="preview-pane" id="preview-pane" aria-label="Live preview">
+            <div class="preview-bar">
+                <span>Live preview</span>
+                <span class="muted small" id="preview-note">Updates as you type</span>
+                <button type="button" class="btn btn-ghost btn-small" id="open-preview">Open in new tab ↗</button>
+            </div>
+            <div class="preview-stage" id="preview-stage">
+                <iframe id="preview" title="Live preview of your site" src="about:blank"></iframe>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==================== DIALOG + TOASTS ==================== -->
+    <dialog id="dialog" class="dialog">
+        <form method="dialog">
+            <h2 id="dialog-title"></h2>
+            <div id="dialog-body"></div>
+            <div class="dialog-actions" id="dialog-actions"></div>
+        </form>
+    </dialog>
+    <div class="toasts" id="toasts" aria-live="polite"></div>
+
+    <datalist id="href-suggestions">
+        <option value="#about">About (top of the page)</option>
+        <option value="#biography">Bio</option>
+        <option value="#skills">Tech stack</option>
+        <option value="#projects">Projects</option>
+        <option value="#experience">Experience</option>
+        <option value="#journey">Journey &amp; awards</option>
+        <option value="#contact">Contact</option>
+        <option value="{resume}">Your CV (PDF)</option>
+        <option value="{github}">Your GitHub</option>
+        <option value="{linkedin}">Your LinkedIn</option>
+        <option value="{email}">Your email</option>
+    </datalist>
+
+    <script src="render.js?v=1"></script>
+    <script src="schema.js?v=1"></script>
+    <script src="admin.js?v=1"></script>
+</body>
+
+</html>

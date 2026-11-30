@@ -1,0 +1,25 @@
+# Runs after every push (including every Publish from the admin portal).
+name: Site checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: index.html matches content/site.json
+        run: node admin/build.js --check
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: AI assistant can answer about everything on the page
+        run: python3 assets/ai/bot.py --smoke

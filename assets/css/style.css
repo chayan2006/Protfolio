@@ -1035,3 +1035,8 @@ html:not(.js) .project-study + .project-study { border-top: 1px solid var(--line
 .bot-reset svg { width: 17px; height: 17px; }
 .bot-reset:hover { background: color-mix(in srgb, var(--canvas) 15%, transparent); }
 .bot-reset:focus-visible { outline-color: var(--canvas); }
+
+/* Intro animation switched off in the admin: show the hero immediately */
+[data-no-intro] .hero .letter,
+[data-no-intro] .hero .hero-mark,
+[data-no-intro] .hero .hero-portrait { opacity: 1 !important; transform: none !important; transition: none !important; }

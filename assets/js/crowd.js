@@ -5,17 +5,15 @@
    walk past him on two canvases: one behind him, one in front.
    With no artwork listed, the scene shows Chayan on his own.
 
-   To add people: export each person as a full-body cutout
-   (transparent PNG/WebP, facing the viewer, feet touching the
-   bottom edge) into assets/footer/people/ and list the files.
+   To add people: upload full-body cutouts (transparent PNG/WebP,
+   facing the viewer, feet touching the bottom edge) in the admin
+   portal under Footer > Footer scene > People.
    ========================================================= */
 (function () {
     'use strict';
 
-    const PEOPLE = [
-        // 'assets/footer/people/person-01.webp',
-        // 'assets/footer/people/person-02.webp',
-    ];
+    // Pedestrian cutouts are managed in the admin portal (Footer > Footer scene > People).
+    const PEOPLE = (window.SITE_CONFIG && window.SITE_CONFIG.people) || [];
 
     const scene = document.querySelector('.crowd-scene');
     if (!scene) return;

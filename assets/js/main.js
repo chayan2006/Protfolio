@@ -19,12 +19,12 @@
 
     function applyTheme(theme) {
         root.setAttribute('data-theme', theme);
-        themeBtn.setAttribute('aria-pressed', String(theme === 'dark'));
+        if (themeBtn) themeBtn.setAttribute('aria-pressed', String(theme === 'dark'));
         if (themeMeta) themeMeta.setAttribute('content', theme === 'dark' ? '#171716' : '#f7f4f0');
     }
     applyTheme(root.getAttribute('data-theme') || 'light');
 
-    themeBtn.addEventListener('click', () => {
+    if (themeBtn) themeBtn.addEventListener('click', () => {   // the admin can hide the toggle
         const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
         applyTheme(next);
         try { localStorage.setItem('theme', next); } catch (e) { /* storage unavailable */ }
@@ -212,9 +212,10 @@
         const name = document.getElementById('cf-name').value.trim();
         const email = document.getElementById('cf-email').value.trim();
         const message = document.getElementById('cf-message').value.trim();
-        const subject = encodeURIComponent('Hello from ' + name);
+        const to = form.dataset.email || (window.SITE_CONFIG && window.SITE_CONFIG.email) || '';
+        const subject = encodeURIComponent((form.dataset.subjectPrefix || 'Hello from ') + name);
         const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
-        window.location.href = 'mailto:chayankhatua2006@gmail.com?subject=' + subject + '&body=' + body;
+        window.location.href = 'mailto:' + to + '?subject=' + subject + '&body=' + body;
         note.textContent = 'Your email app should open with the draft ready.';
     });
 
